@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upside.Zone — Where Edge Counts</title>
+  <meta name="description" content="Upside.Zone — business and technology consultants from Vienna. Your partner for the extraordinary.">
+  <meta name="theme-color" content="#3d4348">
+  <meta property="og:title" content="Upside.Zone — Where Edge Counts">
+  <meta property="og:description" content="Business and technology consultants, pencil pushers sometimes, geeks most of the time.">
+  <meta property="og:image" content="images/logo-light.png">
+  <link rel="icon" href="images/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="skip" type="button" onclick="document.getElementById('main').focus()">Skip to content</button>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#/" aria-label="Upside.Zone — home">
+        <img src="images/logo-dark.png" alt="Upside.Zone — Where Edge Counts" width="578" height="148">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#/" data-route="/">Home</a>
+        <a href="#/business" data-route="/business">Business</a>
+        <a href="#/technology" data-route="/technology">Technology</a>
+        <a href="#/strengths" data-route="/strengths">Strengths</a>
+        <a href="#/contact" data-route="/contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript>
+      <div class="wrap section">
+        <h1>Upside.Zone</h1>
+        <p>Business and technology consultants. Please enable JavaScript to browse this site, or write to
+          <a href="mailto:office@upside.zone">office@upside.zone</a>.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="logo" href="#/"><img src="images/logo-dark.png" alt="Upside.Zone" width="578" height="148"></a>
+        <p>Business and technology consultants, pencil pushers sometimes, geeks most of the time, and whatever else fits that realm — that's what we are!</p>
+        <div class="social">
+          <button type="button" data-social="facebook" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
+          </button>
+          <button type="button" data-social="x" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </button>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="plain">
+          <li><a href="#/business">Business</a></li>
+          <li><a href="#/technology">Technology</a></li>
+          <li><a href="#/strengths">Strengths</a></li>
+          <li><a href="#/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Upside Software GmbH</h4>
+        <p>Gumpendorferstrasse 19<br>1060 Vienna, Austria<br>
+          <a href="mailto:office@upside.zone">office@upside.zone</a></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© <span id="year"></span> Upside Software GmbH · <a href="#/impressum">Impressum</a></span>
+      <span>where_edge_counts<span class="cursor">_</span></span>
+    </div>
+  </footer>
+
+  <dialog id="social-dialog" aria-labelledby="dlg-title">
+    <div class="dlg-head">
+      <h3 class="dlg-title" id="dlg-title"></h3>
+      <button type="button" class="dlg-close" data-close aria-label="Close">×</button>
+    </div>
+    <div class="dlg-body"></div>
+    <div class="dlg-foot"><button type="button" class="btn btn-primary btn-sm" data-close>Close</button></div>
+  </dialog>
+
+  <!-- Duotone filter: maps image brightness from near-black to brand orange; transparency is preserved -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="duo-orange" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 1 0"/>
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0.114 0.941"/>
+        <feFuncG type="table" tableValues="0.125 0.635"/>
+        <feFuncB type="table" tableValues="0.141 0.290"/>
+      </feComponentTransfer>
+    </filter>
+  </svg>
+
+  <script src="app.js"></script>
+</body>
+</html>
