@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 330" role="img" aria-labelledby="t">
+  <title id="t">A moustached man in a suit and glasses, hands on hips, looking very pleased with himself</title>
+  <defs>
+    <style>
+      .body { fill: #4a5157; stroke: #f9b233; stroke-width: 2.5; stroke-linejoin: round; }
+      .head { fill: #3d4348; stroke: #f9b233; stroke-width: 2.5; }
+      .g    { fill: #f9b233; }
+      .o    { fill: #e4861f; }
+    </style>
+  </defs>
+
+  <!-- floor shadow -->
+  <ellipse cx="100" cy="314" rx="72" ry="8" fill="#000" fill-opacity=".16"/>
+
+  <!-- legs and shoes -->
+  <path class="body" d="M70 222 H98 L96 300 H76 Z"/>
+  <path class="body" d="M102 222 H130 L124 300 H104 Z"/>
+  <path class="g" d="M58 312 C58 302 66 298 76 298 H97 V312 Z"/>
+  <path class="g" d="M142 312 C142 302 134 298 124 298 H103 V312 Z"/>
+
+  <!-- arms, elbows out, hands on the belly (drawn behind the jacket) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M62 140 C38 150 28 172 40 186 C50 196 72 196 86 194" stroke="#f9b233" stroke-width="21"/>
+    <path d="M138 140 C162 150 172 172 160 186 C150 196 128 196 114 194" stroke="#f9b233" stroke-width="21"/>
+    <path d="M62 140 C38 150 28 172 40 186 C50 196 72 196 86 194" stroke="#4a5157" stroke-width="16"/>
+    <path d="M138 140 C162 150 172 172 160 186 C150 196 128 196 114 194" stroke="#4a5157" stroke-width="16"/>
+  </g>
+
+  <!-- jacket -->
+  <path class="body" d="M100 116 C72 116 56 124 54 148 L60 228 H140 L146 148 C144 124 128 116 100 116 Z"/>
+  <!-- shirt, lapels, tie -->
+  <path d="M86 118 L100 160 L114 118 Z" fill="#f3f2ee" fill-opacity=".9"/>
+  <path d="M84 118 L98 176 M116 118 L102 176" stroke="#f9b233" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path class="o" d="M95 124 H105 L103 133 L108 168 L100 178 L92 168 L97 133 Z"/>
+  <!-- pocket square -->
+  <path class="g" d="M120 146 l6 -6 l4 6 z"/>
+  <path d="M116 146.5 H134" stroke="#f9b233" stroke-width="2"/>
+
+  <!-- hands -->
+  <circle class="head" cx="86" cy="194" r="9"/>
+  <circle class="head" cx="114" cy="194" r="9"/>
+  <circle cx="100" cy="212" r="2.5" class="g"/>
+
+  <!-- neck and head -->
+  <rect x="91" y="100" width="18" height="18" fill="#3d4348"/>
+  <ellipse class="head" cx="100" cy="74" rx="30" ry="34"/>
+
+  <!-- the quiff -->
+  <path class="g" d="M70 66 C68 46 82 38 98 40 C106 28 124 28 131 38 C136 46 133 56 130 64 C122 54 108 52 96 55 C84 58 76 62 70 66 Z"/>
+
+  <!-- glasses -->
+  <g fill="none" stroke="#e4861f" stroke-width="3" stroke-linejoin="round">
+    <rect x="75" y="68" width="21" height="15" rx="3"/>
+    <rect x="104" y="68" width="21" height="15" rx="3"/>
+    <path d="M96 73 H104 M75 72 H70 M125 72 H130"/>
+  </g>
+  <circle cx="86" cy="76" r="2.2" fill="#f3f2ee"/>
+  <circle cx="114" cy="76" r="2.2" fill="#f3f2ee"/>
+
+  <!-- the moustache -->
+  <path class="g" d="M100 93 C92 87 80 88 74 98 C70 104 64 104 62 100 C64 110 78 110 86 103 C92 99 96 99 100 100 C104 99 108 99 114 103 C122 110 136 110 138 100 C136 104 130 104 126 98 C120 88 108 87 100 93 Z"/>
+
+  <!-- smug little sparkles -->
+  <g stroke="#e4861f" stroke-width="2" stroke-linecap="round">
+    <path d="M160 40 v12 M154 46 h12"/>
+    <path d="M30 96 v10 M25 101 h10"/>
+    <path d="M172 112 v8 M168 116 h8"/>
+  </g>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-labelledby="t">
+  <title id="t">A terminal window showing a chart that breaks sharply upward, crowned by the Upside.Zone crown, with code and bar-chart cards floating beside it</title>
+  <defs>
+    <style>
+      .win    { fill: #3d4348; }
+      .deep   { fill: #2f3438; }
+      .card   { fill: #2f3438; stroke: #f9b233; stroke-width: 2; }
+      .gridln { stroke: #f3f2ee; stroke-opacity: .07; stroke-width: 1; }
+      .axis   { stroke: #6a7178; stroke-width: 1.5; }
+      .link   { stroke: #e4861f; stroke-opacity: .7; stroke-width: 1.5; stroke-dasharray: 3 5; fill: none; }
+      .line   { fill: #f3f2ee; fill-opacity: .45; }
+      .o      { fill: #e4861f; }
+      .g      { fill: #f9b233; }
+      .brk    { fill: none; stroke: #e4861f; stroke-width: 3; }
+    </style>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f9b233" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f9b233" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="plot"><rect x="84" y="150" width="372" height="210"/></clipPath>
+  </defs>
+
+  <!-- corner brackets (same device as the site's framed art) -->
+  <path class="brk" d="M20 64 V20 H64"/>
+  <path class="brk" d="M540 456 V500 H496"/>
+
+  <!-- main window: hard offset shadow, body, title bar -->
+  <rect x="72" y="104" width="400" height="300" rx="6" fill="#000" fill-opacity=".14"/>
+  <rect class="win" x="60" y="92" width="400" height="300" rx="6"/>
+  <path class="deep" d="M66 92 H454 a6 6 0 0 1 6 6 V122 H60 V98 a6 6 0 0 1 6 -6 Z"/>
+  <circle cx="80" cy="107" r="4.5" class="o"/>
+  <circle cx="95" cy="107" r="4.5" class="g"/>
+  <circle cx="110" cy="107" r="4.5" fill="#6a7178"/>
+  <rect x="200" y="104" width="120" height="6" rx="3" class="line" fill-opacity=".25"/>
+
+  <!-- plot grid -->
+  <g class="gridln">
+    <path d="M84 184.5 H456 M84 226.5 H456 M84 268.5 H456 M84 310.5 H456"/>
+    <path d="M146.5 150 V352 M208.5 150 V352 M270.5 150 V352 M332.5 150 V352 M394.5 150 V352"/>
+  </g>
+  <path class="axis" d="M84 352.5 H440"/>
+
+  <!-- the chart: grinding sideways, then the edge -->
+  <g clip-path="url(#plot)">
+    <path d="M90 318 L130 326 L166 306 L204 316 L240 300 L276 310 L312 292 L350 182 L400 154 L440 140 V352 H90 Z" fill="url(#area)"/>
+  </g>
+  <polyline points="90,318 130,326 166,306 204,316 240,300 276,310 312,292" fill="none" stroke="#b4bac0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="312,292 350,182 400,154 440,140" fill="none" stroke="#f9b233" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- the breakout point -->
+  <path d="M312 292 V352" stroke="#e4861f" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <circle cx="312" cy="292" r="9" fill="#3d4348" stroke="#e4861f" stroke-width="3"/>
+  <circle cx="312" cy="292" r="3" class="o"/>
+  <circle cx="440" cy="140" r="5" class="g"/>
+
+  <!-- prompt line at the bottom of the window -->
+  <path d="M206 370 l7 5 -7 5" fill="none" stroke="#f9b233" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="220" y="373" width="96" height="4" rx="2" class="line"/>
+  <rect x="322" y="368" width="9" height="14" class="o"/>
+
+  <!-- crown sitting on the peak (the Upside.Zone mark) -->
+  <g transform="translate(400 40) scale(.44)" class="g">
+    <circle cx="12.5" cy="72.5" r="11.5"/>
+    <circle cx="90" cy="37.5" r="15"/>
+    <circle cx="167.5" cy="72.5" r="11.5"/>
+    <path d="M14 78 L62.5 99 L90 48 L117.5 99 L166 78 L137.5 140 H42.5 Z"/>
+    <rect x="40" y="137" width="100" height="9" rx="4.5"/>
+  </g>
+  <path class="link" d="M440 132 V112"/>
+
+  <!-- floating card: code (bottom left) -->
+  <rect x="34" y="350" width="150" height="104" rx="5" fill="#000" fill-opacity=".14" transform="translate(8 8)"/>
+  <rect class="card" x="34" y="350" width="150" height="104" rx="5"/>
+  <rect x="48" y="366" width="46" height="5" rx="2.5" class="o"/>
+  <rect x="62" y="380" width="80" height="5" rx="2.5" class="line"/>
+  <rect x="62" y="394" width="56" height="5" rx="2.5" class="line"/>
+  <rect x="76" y="408" width="70" height="5" rx="2.5" class="g"/>
+  <rect x="62" y="422" width="40" height="5" rx="2.5" class="line"/>
+  <rect x="48" y="436" width="22" height="5" rx="2.5" class="o"/>
+
+  <!-- floating card: bars (right) -->
+  <rect x="404" y="270" width="124" height="100" rx="5" fill="#000" fill-opacity=".14" transform="translate(8 8)"/>
+  <rect class="card" x="404" y="270" width="124" height="100" rx="5"/>
+  <rect x="420" y="330" width="14" height="22" fill="#6a7178"/>
+  <rect x="440" y="320" width="14" height="32" fill="#6a7178"/>
+  <rect x="460" y="306" width="14" height="46" class="o"/>
+  <rect x="480" y="288" width="14" height="64" class="g"/>
+  <path d="M414 352.5 H514" class="axis"/>
+
+  <!-- sparkles -->
+  <g stroke="#e4861f" stroke-width="2" stroke-linecap="round">
+    <path d="M500 196 v12 M494 202 h12"/>
+    <path d="M36 150 v10 M31 155 h10"/>
+    <path d="M290 486 v10 M285 491 h10"/>
+  </g>
+</svg>

@@ -138,7 +138,7 @@
                 '<a class="btn btn-outline" href="#/strengths">Why us</a>' +
               '</div>' +
             '</div>' +
-            '<img class="hero-art" src="images/hero.png" alt="Isometric illustration of a team building business charts" width="605" height="595">' +
+            '<img class="hero-art" src="images/hero.svg" alt="A terminal window showing a chart that breaks sharply upward, crowned by the Upside.Zone crown" width="560" height="520">' +
           '</div>' +
           '<nav class="index-strip" aria-label="Sections">' +
             '<a href="#/business"><span class="n">01</span><strong>Business <span>→</span></strong></a>' +
@@ -205,7 +205,7 @@
             '<figure><img src="images/team-4.png" alt="" loading="lazy"><figcaption>Senior senior</figcaption></figure>' +
           '</div>' +
           '<div class="reveal">' +
-            '<img src="images/hipster.png" alt="Cartoon of a moustached man in a suit" width="150" loading="lazy">' +
+            '<img src="images/hipster.svg" alt="Cartoon of a moustached man in a suit and glasses, hands on hips" width="150" height="248" loading="lazy">' +
             '<div><p class="lead">You didn’t buy that for a single second, right? Or did you?</p>' +
             '<p>Mystery solved — do you really think a bunch of hard-core pencil pushers and nerds look like that? Everyone has these team pages nowadays, so we just had to follow the trend. Whilst we don’t look that awesome, rest assured that we dress well and have good manners (most of the time). If you still feel the need to see our faces … hire us, and resistance will become futile!</p></div>' +
           '</div>' +

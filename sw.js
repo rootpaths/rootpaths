@@ -11,7 +11,7 @@
      The new worker activates immediately and deletes all older caches.
    ========================================================================== */
 
-const VERSION = "2026-11-28.4b8d90f";
+const VERSION = "2026-11-28.team-svg";
 const CORE_CACHE = `uz-core-${VERSION}`;
 const ASSET_CACHE = `uz-assets-${VERSION}`;
 
@@ -29,7 +29,7 @@ const CORE = [
   "./images/icons/icon-512.png",
   "./images/icons/icon-maskable-512.png",
   "./images/icons/apple-touch-icon.png",
-  "./images/hero.png",
+  "./images/hero.svg",
   "./images/crown.png"
 ];
 
