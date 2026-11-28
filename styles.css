@@ -400,15 +400,14 @@ details .body { padding-bottom: 20px; color: var(--muted); }
 .duo-frame::after { bottom: -2px; right: -2px; border-left: 0; border-top: 0; }
 .duo {
   position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 16 / 10;
-  display: grid; place-items: center; padding: 5% 4%;
+  display: grid; place-items: center; padding: 2% 3%;
   background-color: var(--charcoal);
   background-image:
     linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
   background-size: 24px 24px;
 }
-/* artwork recoloured by the #duo-orange SVG filter (index.html) — background stays brand charcoal */
-.duo img { width: 100%; filter: url(#duo-orange) contrast(1.05); position: relative; }
+.duo img { width: 100%; position: relative; }
 .duo::after {
   content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
   background:

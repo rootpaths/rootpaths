@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t">
+  <title id="t">Four people working side by side at a long desk, with code, charts and a terminal floating above them</title>
+  <defs>
+    <style>
+      .body   { fill: #4a5157; stroke: #f9b233; stroke-width: 2; }
+      .head   { fill: #3d4348; stroke: #f9b233; stroke-width: 2; }
+      .hair   { fill: #f9b233; }
+      .screen { fill: #2f3438; stroke: #e4861f; stroke-width: 2; }
+      .card   { fill: #2f3438; stroke: #6a7178; stroke-width: 1.5; }
+      .link   { stroke: #f9b233; stroke-opacity: .45; stroke-width: 1.5; stroke-dasharray: 3 5; fill: none; }
+      .line   { fill: #f3f2ee; fill-opacity: .45; }
+      .o      { fill: #e4861f; }
+      .g      { fill: #f9b233; }
+    </style>
+  </defs>
+
+  <!-- floor shadow -->
+  <ellipse cx="320" cy="354" rx="280" ry="14" fill="#000" fill-opacity=".18"/>
+
+  <!-- desk legs -->
+  <rect x="82" y="268" width="6" height="84" class="o"/>
+  <rect x="552" y="268" width="6" height="84" class="o"/>
+  <path d="M88 334 H552" stroke="#e4861f" stroke-opacity=".45" stroke-width="3"/>
+
+  <!-- connectors from people to their work -->
+  <path class="link" d="M150 158 V118"/>
+  <path class="link" d="M260 158 V110"/>
+  <path class="link" d="M380 158 V110"/>
+  <path class="link" d="M490 158 V110"/>
+  <path class="link" d="M204 84 H214 M306 72 H330 M430 78 H440"/>
+
+  <!-- person 1: short hair -->
+  <path class="body" d="M116 262 C116 222 126 204 150 204 C174 204 184 222 184 262 Z"/>
+  <circle class="head" cx="150" cy="178" r="17"/>
+  <path class="hair" d="M133 177 a17 17 0 0 1 34 0 q-7 -8 -17 -8 q-10 0 -17 8 z"/>
+
+  <!-- person 2: headphones -->
+  <path class="body" d="M226 262 C226 222 236 204 260 204 C284 204 294 222 294 262 Z"/>
+  <circle class="head" cx="260" cy="178" r="17"/>
+  <path d="M240 180 a20 20 0 0 1 40 0" fill="none" stroke="#e4861f" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="236" y="174" width="7" height="14" rx="3" class="o"/>
+  <rect x="277" y="174" width="7" height="14" rx="3" class="o"/>
+
+  <!-- person 3: bun and beard -->
+  <path class="body" d="M346 262 C346 222 356 204 380 204 C404 204 414 222 414 262 Z"/>
+  <circle class="head" cx="380" cy="178" r="17"/>
+  <circle cx="380" cy="157" r="6" class="hair"/>
+  <path class="hair" d="M367 183 q13 19 26 0 q-13 6 -26 0 z"/>
+
+  <!-- person 4: glasses -->
+  <path class="body" d="M456 262 C456 222 466 204 490 204 C514 204 524 222 524 262 Z"/>
+  <circle class="head" cx="490" cy="178" r="17"/>
+  <g fill="none" stroke="#e4861f" stroke-width="2.2">
+    <circle cx="483" cy="179" r="5"/><circle cx="497" cy="179" r="5"/><path d="M488 179 h4"/>
+  </g>
+  <path class="hair" d="M474 172 a17 17 0 0 1 32 0 l-4 -2 q-12 -10 -24 0 z"/>
+
+  <!-- laptops (seen from behind) -->
+  <g>
+    <rect class="screen" x="120" y="222" width="60" height="38" rx="3"/><circle cx="150" cy="241" r="4" class="g"/>
+    <rect class="screen" x="230" y="222" width="60" height="38" rx="3"/><circle cx="260" cy="241" r="4" class="g"/>
+    <rect class="screen" x="350" y="222" width="60" height="38" rx="3"/><circle cx="380" cy="241" r="4" class="g"/>
+    <rect class="screen" x="460" y="222" width="60" height="38" rx="3"/><circle cx="490" cy="241" r="4" class="g"/>
+  </g>
+
+  <!-- desk top -->
+  <rect x="60" y="260" width="520" height="9" rx="2" class="o"/>
+
+  <!-- coffee -->
+  <rect x="313" y="244" width="14" height="16" rx="2" fill="#f3f2ee" fill-opacity=".85"/>
+  <path d="M327 248 h3 a4 4 0 0 1 0 8 h-3" fill="none" stroke="#f3f2ee" stroke-opacity=".85" stroke-width="2"/>
+  <path d="M317 238 q-3 -5 0 -10 M323 238 q-3 -5 0 -10" fill="none" stroke="#f3f2ee" stroke-opacity=".4" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- plant -->
+  <path d="M546 260 l3 -18 h18 l3 18 z" class="o"/>
+  <path d="M558 242 c-2 -14 -12 -20 -18 -22 c4 8 8 16 18 22 z M558 242 c2 -16 10 -24 18 -26 c-2 10 -8 20 -18 26 z M558 242 c0 -12 2 -22 0 -30 c-4 8 -4 20 0 30 z" class="g"/>
+
+  <!-- card 1: code editor -->
+  <rect class="card" x="96" y="52" width="108" height="66" rx="4"/>
+  <circle cx="107" cy="62" r="2.5" class="o"/><circle cx="115" cy="62" r="2.5" class="g"/><circle cx="123" cy="62" r="2.5" fill="#6a7178"/>
+  <rect x="106" y="74" width="40" height="4" rx="2" class="o"/>
+  <rect x="116" y="84" width="58" height="4" rx="2" class="line"/>
+  <rect x="116" y="94" width="38" height="4" rx="2" class="line"/>
+  <rect x="106" y="104" width="24" height="4" rx="2" class="o"/>
+
+  <!-- card 2: bar chart -->
+  <rect class="card" x="214" y="36" width="92" height="74" rx="4"/>
+  <rect x="226" y="80" width="10" height="18" class="g"/>
+  <rect x="242" y="68" width="10" height="30" class="o"/>
+  <rect x="258" y="56" width="10" height="42" class="g"/>
+  <rect x="274" y="72" width="10" height="26" class="o"/>
+  <path d="M222 98.5 H298" stroke="#6a7178" stroke-width="1.5"/>
+
+  <!-- card 3: terminal -->
+  <rect class="card" x="330" y="46" width="100" height="64" rx="4"/>
+  <path d="M342 62 l8 6 -8 6" fill="none" stroke="#f9b233" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="356" y="72" width="18" height="3" rx="1.5" class="o"/>
+  <rect x="342" y="84" width="52" height="4" rx="2" class="line"/>
+  <rect x="342" y="94" width="30" height="4" rx="2" class="line"/>
+
+  <!-- card 4: line chart -->
+  <rect class="card" x="440" y="40" width="100" height="70" rx="4"/>
+  <polyline points="452,94 472,80 488,86 508,62 528,70" fill="none" stroke="#f9b233" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g class="o"><circle cx="472" cy="80" r="3"/><circle cx="508" cy="62" r="3"/></g>
+  <path d="M450 100.5 H530" stroke="#6a7178" stroke-width="1.5"/>
+
+  <!-- sparkles -->
+  <g stroke="#f9b233" stroke-opacity=".6" stroke-width="1.5" stroke-linecap="round">
+    <path d="M70 120 v10 M65 125 h10"/>
+    <path d="M590 140 v8 M586 144 h8"/>
+    <path d="M318 26 v8 M314 30 h8"/>
+  </g>
+</svg>

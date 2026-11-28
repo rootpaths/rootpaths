@@ -156,7 +156,7 @@
             '<p>But as in any other business, it’s not just about the person that runs it but about the people that contribute. So in a nutshell, we are an outstanding selection of experts with senior skills in business and technology matters.</p>' +
           '</div>' +
           '<figure class="duo-frame">' +
-            '<div class="duo"><img src="images/about.png" alt="Illustration of a team working at their laptops" width="719" height="266" loading="lazy"></div>' +
+            '<div class="duo"><img class="flat" src="images/about.svg" alt="Illustration of four people working side by side at a long desk" width="640" height="400" loading="lazy"></div>' +
             '<figcaption><span>fig. 01</span> the team, hard at work (roughly)</figcaption>' +
           '</figure>' +
         '</div></section>' +
