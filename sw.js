@@ -11,7 +11,7 @@
      The new worker activates immediately and deletes all older caches.
    ========================================================================== */
 
-const VERSION = "2026-11-28.1";
+const VERSION = "2026-11-28.4b8d90f";
 const CORE_CACHE = `uz-core-${VERSION}`;
 const ASSET_CACHE = `uz-assets-${VERSION}`;
 
