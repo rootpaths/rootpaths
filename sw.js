@@ -21,8 +21,14 @@ const CORE = [
   "./index.html",
   `./styles.css?v=${VERSION}`,
   `./app.js?v=${VERSION}`,
+  "./manifest.webmanifest",
   "./images/logo-dark.png",
   "./images/favicon.ico",
+  "./images/icons/favicon.svg",
+  "./images/icons/icon-192.png",
+  "./images/icons/icon-512.png",
+  "./images/icons/icon-maskable-512.png",
+  "./images/icons/apple-touch-icon.png",
   "./images/hero.png",
   "./images/crown.png"
 ];
@@ -53,7 +59,7 @@ function isCore(request, url) {
     request.destination === "document" ||
     request.destination === "script" ||
     request.destination === "style" ||
-    /\.(?:html|css|js)$/.test(url.pathname);
+    /\.(?:html|css|js|webmanifest)$/.test(url.pathname);
 }
 
 async function networkFirst(request) {

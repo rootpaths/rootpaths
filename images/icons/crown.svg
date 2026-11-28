@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <!-- Upside.Zone crown, redrawn as a vector from the original icon -->
+  <g fill="#f9b233">
+    <circle cx="12.5" cy="72.5" r="11.5"/>
+    <circle cx="90" cy="37.5" r="15"/>
+    <circle cx="167.5" cy="72.5" r="11.5"/>
+    <path d="M14 78 L62.5 99 L90 48 L117.5 99 L166 78 L137.5 140 H42.5 Z"/>
+    <rect x="40" y="137" width="100" height="9" rx="4.5"/>
+    <rect x="32" y="148" width="116" height="7" rx="3.5"/>
+  </g>
+</svg>
